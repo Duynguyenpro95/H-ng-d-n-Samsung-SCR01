@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hướng dẫn Toàn tập Samsung Galaxy 5G Mobile Wi-Fi (SCR01) — DUY NGUYỄN</title>
+<style>
+  :root {
+    --bg: #eef2ff;
+    --card: #ffffff;
+    --primary: #5b21b6;
+    --accent: #ff1770;
+    --cyan: #0891b2;
+    --text: #1e293b;
+    --muted: #64748b;
+    --code-bg: #0f172a;
+    --code-text: #e2e8f0;
+    --warn-bg: #fff7ed;
+    --warn-border: #f97316;
+    --ok-bg: #ecfdf5;
+    --ok-border: #10b981;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f5f3ff 50%, #ecfeff 100%);
+    color: var(--text);
+    line-height: 1.65;
+    padding: 24px 16px 60px;
+  }
+  .container { max-width: 920px; margin: 0 auto; }
+  header {
+    background: linear-gradient(135deg, #5b21b6 0%, #9333ea 55%, #ec4899 100%);
+    color: #fff;
+    border-radius: 20px;
+    padding: 28px 28px 24px;
+    box-shadow: 0 12px 30px rgba(91, 33, 182, 0.22);
+    margin-bottom: 22px;
+  }
+  header h1 { margin: 0 0 8px; font-size: 1.7rem; letter-spacing: -0.3px; }
+  header p { margin: 0; opacity: 0.92; font-size: 0.98rem; }
+  .brand-bar {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.32);
+    padding: 5px 14px 5px 6px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+  }
+  .brand-logo {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: #fff; color: #5b21b6;
+    font-weight: 900; font-size: 0.78rem; letter-spacing: 0;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .badge {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+  nav.toc {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+  }
+  nav.toc h2 { margin: 0 0 10px; font-size: 1.05rem; color: var(--primary); }
+  nav.toc ul {
+    margin: 0; padding: 0; list-style: none;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 16px;
+  }
+  nav.toc a { color: var(--text); text-decoration: none; font-size: 0.93rem; font-weight: 500; }
+  nav.toc a:hover { color: var(--primary); text-decoration: underline; }
+
+  section.card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(91, 33, 182, 0.08);
+  }
+  section.card h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    color: var(--primary);
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 8px;
+  }
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 8px;
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    color: #fff; font-size: 0.9rem; font-weight: 700; flex-shrink: 0;
+  }
+  h3 { margin: 16px 0 6px; font-size: 1.02rem; color: #334155; }
+  ul, ol { margin: 6px 0 12px; padding-left: 22px; }
+  li { margin-bottom: 5px; }
+  code {
+    background: #f1f5f9; color: #7c2d12;
+    padding: 2px 6px; border-radius: 5px;
+    font-family: Consolas, "Cascadia Code", monospace; font-size: 0.9em;
+  }
+  .code-wrap {
+    position: relative;
+    margin: 10px 0 14px;
+  }
+  pre {
+    margin: 0;
+    background: var(--code-bg);
+    color: var(--code-text);
+    padding: 13px 76px 13px 15px;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-family: Consolas, "Cascadia Code", monospace;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  pre code { background: transparent; color: inherit; padding: 0; }
+  .copy-btn {
+    position: absolute; top: 8px; right: 8px;
+    background: #334155; color: #fff; border: none;
+    border-radius: 8px; padding: 5px 10px;
+    font-size: 0.78rem; cursor: pointer; font-weight: 600;
+  }
+  .copy-btn:hover { background: #475569; }
+  .copy-btn.copied { background: #10b981; }
+  .note {
+    border-left: 4px solid var(--warn-border);
+    background: var(--warn-bg);
+    padding: 11px 14px;
+    border-radius: 0 10px 10px 0;
+    margin: 12px 0;
+    font-size: 0.93rem;
+  }
+  .tip {
+    border-left: 4px solid var(--ok-border);
+    background: var(--ok-bg);
+    padding: 11px 14px;
+    border-radius: 0 10px 10px 0;
+    margin: 12px 0;
+    font-size: 0.93rem;
+  }
+  table {
+    width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 0.93rem;
+  }
+  th, td {
+    border: 1px solid #e2e8f0; padding: 9px 12px; text-align: left;
+  }
+  th { background: #f8fafc; color: var(--primary); font-weight: 700; }
+  a { color: #6d28d9; }
+  footer {
+    text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 28px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="brand-bar"><span class="brand-logo">DN</span><span>DUY NGUYỄN • SCR01 EDITION</span></div>
+    <h1>Samsung Galaxy 5G Mobile Wi-Fi (SCR01) — Sổ tay DUY NGUYỄN</h1>
+    <p>Tài liệu lưu offline biên soạn riêng cho <strong>DUY NGUYỄN</strong>: scrcpy, SIM Việt Nam, up ROM <code>SCR01KDU1AVK2</code>, Root <code>SCRoot</code> (KernelSU-Next), nhận SMS và app tiện ích.</p>
+    <div class="badges">
+      <span class="badge">Model: SCR01 (SM-H412J)</span>
+      <span class="badge">Firmware chuẩn: SCR01KDU1AVK2</span>
+      <span class="badge">Android 11 • Kernel 4.14.186</span>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <h2>Mục lục nhanh</h2>
+    <ul>
+      <li><a href="#s1">1. Bật USB Debugging &amp; Chiếu màn hình scrcpy</a></li>
+      <li><a href="#s2">2. Cấu hình SIM Việt Nam &amp; Đổi bàn phím QWERTY</a></li>
+      <li><a href="#s3">3. Up Firmware SCR01KDU1AVK2 bằng Odin</a></li>
+      <li><a href="#s4">4. Root SCR01 bằng SCRoot (KernelSU-Next)</a></li>
+      <li><a href="#s5">5. Cài module nhận/gửi tin nhắn SMS</a></li>
+      <li><a href="#s6">6. Cài app tiện ích (Aurora Store, MT Manager)</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1 -->
+  <section class="card" id="s1">
+    <h2><span class="step-num">1</span> Bật USB Debugging &amp; Kết nối scrcpy lên máy tính</h2>
+    <ol>
+      <li>Trên màn hình SCR01, mở <strong>Menu (☰)</strong> &rarr; <strong>About (概要)</strong> &rarr; <strong>Information / Status (ステータス)</strong>.</li>
+      <li>Bấm liên tục <strong>10 lần vào dòng IMEI</strong> để mở khóa <em>Developer Options</em>.</li>
+      <li>Quay lại, vào <strong>Developer Options</strong> &rarr; bật <strong>USB Debugging</strong>.</li>
+      <li>Cắm cáp USB-C truyền dữ liệu từ SCR01 vào máy tính (cài <strong>Samsung USB Driver</strong> nếu Windows chưa nhận).</li>
+      <li>Trên SCR01 tích chọn <em>Always allow</em> &rarr; bấm <strong>Allow</strong>.</li>
+    </ol>
+    <p>Mở <code>cmd</code> trong thư mục <code>scrcpy-win64-v5.1</code> và chạy:</p>
+    <div class="code-wrap"><pre><code>scrcpy</code></pre><button class="copy-btn">Copy</button></div>
+    <p>Nếu cắm nhiều máy cùng lúc, kiểm tra mã máy rồi chạy theo mã:</p>
+    <div class="code-wrap"><pre><code>adb devices
+scrcpy -s &lt;mã_thiết_bị&gt;</code></pre><button class="copy-btn">Copy</button></div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" id="s2">
+    <h2><span class="step-num">2</span> Cấu hình SIM Việt Nam (4G/5G) &amp; Đổi bàn phím QWERTY</h2>
+    <p>SCR01 là máy quốc tế sẵn (SIM-free), hỗ trợ tốt băng tần 4G (B1, B3) và 5G (n78) tại Việt Nam. Sau khi lắp SIM, vào <strong>Menu (☰) &rarr; Communication Setting &rarr; APN &rarr; dấu + (Add)</strong>:</p>
+    <table>
+      <thead>
+        <tr><th>Nhà mạng</th><th>Name</th><th>Access point name (APN)</th><th>Username / Password</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>VinaPhone</strong></td><td><code>Vinaphone</code></td><td><code>m3-world</code></td><td><code>mms</code> / <code>mms</code> (hoặc để trống)</td></tr>
+        <tr><td><strong>Viettel</strong></td><td><code>Viettel</code></td><td><code>v-internet</code></td><td>Để trống</td></tr>
+        <tr><td><strong>MobiFone</strong></td><td><code>Mobifone</code></td><td><code>m-wap</code></td><td>Để trống</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Authentication:</strong> <code>Auto</code> &nbsp;|&nbsp; <strong>PDN:</strong> <code>IPv4/IPv6</code> (hoặc <code>IPv4</code>).</li>
+      <li>Bấm <strong>Save</strong> &rarr; chạm chọn APN vừa tạo &rarr; bấm <strong>Save</strong> lần nữa ở góc dưới phải.</li>
+    </ul>
+    <h3>Đổi bàn phím số (3x4 kiểu Nhật) sang QWERTY</h3>
+    <p>Khi bàn phím hiện lên, bấm biểu tượng <strong>bánh răng (⚙️)</strong> ở thanh công cụ bàn phím &rarr; <strong>Languages and types</strong> &rarr; <strong>English (US)</strong> &rarr; chọn <strong>Qwerty</strong>. <em>(Khi mở scrcpy có thể gõ trực tiếp bằng bàn phím máy tính).</em></p>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" id="s3">
+    <h2><span class="step-num">3</span> Up đúng Firmware <code>SCR01KDU1AVK2</code> qua Odin</h2>
+    <div class="note">
+      <strong>Lưu ý quan trọng:</strong> <code>SCRoot</code> và module SMS yêu cầu <strong>chính xác bản <code>SCR01KDU1AVK2</code></strong> (CSC: <code>KDI</code>, Bit <code>1</code>, Android 11). <strong>Tuyệt đối không bấm Software Update (OTA)</strong> trên máy.
+    </div>
+    <ol>
+      <li>Tải đúng firmware <code>SCR01KDU1AVK2</code> tại <a href="https://samfw.com/firmware/SCR01" target="_blank">samfw.com/firmware/SCR01</a> và giải nén lấy 4 file <code>BL</code>, <code>AP</code>, <code>CP</code>, <code>CSC / HOME_CSC</code>.</li>
+      <li>Đóng cửa sổ <code>scrcpy</code>, đưa SCR01 vào <strong>Download Mode</strong> bằng lệnh:
+        <div class="code-wrap"><pre><code>adb reboot download</code></pre><button class="copy-btn">Copy</button></div>
+        <em>(Hoặc bằng tay: tắt nguồn hoàn toàn &rarr; nhấn giữ nút Nguồn đồng thời cắm cáp USB vào máy tính).</em>
+      </li>
+      <li>Mở <strong>Odin 3.14.4</strong>, kiểm tra ô <strong>ID:COM</strong> sáng xanh &rarr; chọn đủ 4 ô: <strong>BL</strong>, <strong>AP</strong>, <strong>CP</strong>, <strong>CSC</strong> (chọn <code>HOME_CSC</code> để giữ dữ liệu hoặc <code>CSC</code> để xóa sạch máy). Ô <strong>USERDATA</strong> để trống.</li>
+      <li>Bấm <strong>Start</strong> và không rút cáp cho tới khi báo xanh <strong>PASS!</strong> và máy tự khởi động lại.</li>
+    </ol>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" id="s4">
+    <h2><span class="step-num">4</span> Root SCR01 bằng SCRoot (KernelSU-Next)</h2>
+    <ol>
+      <li>Tải APK mới nhất tại <a href="https://github.com/hackintoanetwork/SCRoot/releases" target="_blank">github.com/hackintoanetwork/SCRoot/releases</a> (ví dụ <code>SCRoot-SCR01-1.1.1.apk</code>) vào thư mục <code>Downloads</code>.</li>
+      <li>Mở <code>cmd</code> trong thư mục <code>scrcpy-win64-v5.1</code>, cài và mở app:
+        <div class="code-wrap"><pre><code>adb install ..\SCRoot-SCR01-1.1.1.apk
+adb shell am start -n com.scr01.scroot/.MainActivity</code></pre><button class="copy-btn">Copy</button></div>
+      </li>
+      <li>Trong app <strong>SCRoot</strong>: bật công tắc <strong>Run at boot</strong> (hoặc bấm <strong>Enable auto root</strong>).</li>
+      <li>Khởi động lại máy (<code>adb reboot</code> hoặc giữ nút Nguồn &rarr; Restart). Lưu ý: exploit chỉ chạy trong <strong>240 giây đầu</strong> sau khi bật máy.</li>
+      <li>Khi máy lên màn hình chính, <strong>để yên không chạm 1–2 phút</strong> cho đến khi thanh thông báo hiện <strong>Automatic root complete</strong>.</li>
+    </ol>
+    <div class="note">
+      <strong>KHÔNG nâng cấp KernelSU-Next trực tiếp từ thông báo bên trong app!</strong> Bản <code>SCR-01-KSU</code> là bản tùy biến riêng đi kèm SCRoot và bị kiểm tra chữ ký khi khởi động. Chỉ cập nhật khi có bản <code>SCRoot</code> mới.
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" id="s5">
+    <h2><span class="step-num">5</span> Cài module nhận/gửi tin nhắn SMS (<code>SCR01-SMS-Receive</code>)</h2>
+    <ol>
+      <li>Tải file <code>.zip</code> mới nhất tại <a href="https://github.com/27Aaron/SCR01-SMS-Receive/releases" target="_blank">github.com/27Aaron/SCR01-SMS-Receive/releases</a> (ví dụ <code>SCR01-SMS-Receive-v0.1.2.zip</code>) vào <code>Downloads</code>.</li>
+      <li>Cài bằng <strong>KernelSU-Next &rarr; Module &rarr; Install</strong> chọn file zip, <em>hoặc</em> chạy 3 lệnh ADB:
+        <div class="code-wrap"><pre><code>adb push ..\SCR01-SMS-Receive-v0.1.2.zip /data/local/tmp/
+adb shell "su -c 'ksud module install /data/local/tmp/SCR01-SMS-Receive-v0.1.2.zip'"
+adb reboot</code></pre><button class="copy-btn">Copy</button></div>
+      </li>
+      <li>Khởi động lại máy, chờ SCRoot chạy xong + thêm <strong>2–3 phút</strong>. Kiểm tra trạng thái bằng lệnh:
+        <div class="code-wrap"><pre><code>adb shell "su -c 'cat /data/adb/scr01_sms_receive_state/run.log'"</code></pre><button class="copy-btn">Copy</button></div>
+        Thấy dòng <code>Active:</code> là thành công.
+      </li>
+    </ol>
+    <div class="tip">
+      <strong>Nếu SIM không có gói data</strong> và log báo <code>Fossify Messages unavailable</code>: Tải file APK <strong>Fossify Messages</strong> trên máy tính tại <a href="https://github.com/FossifyOrg/Messages/releases" target="_blank">github.com/FossifyOrg/Messages/releases</a> &rarr; cài bằng <code>adb install ..\messages-...apk</code> &rarr; <code>adb reboot</code>. Nhận SMS vẫn hoạt động bình thường không cần data!
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="card" id="s6">
+    <h2><span class="step-num">6</span> App tiện ích khuyên dùng</h2>
+    <ul>
+      <li><strong>Aurora Store</strong> (thay thế CH Play siêu nhẹ, không cần dịch vụ Google): tải tại <a href="https://auroraoss.com/files" target="_blank">auroraoss.com/files</a> (vào <code>AuroraStore &rarr; Release</code>). Luôn đăng nhập bằng chế độ <strong>Anonymous (Ẩn danh)</strong>.
+        <br><em>Lưu ý:</em> <strong>Không bấm Update All</strong> cho <em>Fossify Messages, Samsung Push Service, Samsung Smart Switch</em>.</li>
+      <li><strong>MT Manager</strong> (quản lý file 2 cửa sổ + hỗ trợ Root): tải bản chính thức <code>正式版</code> tại <a href="https://mt2.cn" target="_blank">mt2.cn</a>. Cấp quyền Root trong <strong>KernelSU-Next &rarr; Superuser</strong>.</li>
+      <li><strong>Cài nhanh mọi file APK:</strong> Kéo thả thẳng file <code>.apk</code> vào cửa sổ <code>scrcpy</code> hoặc gõ <code>adb install ..\ten_file.apk</code>.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <strong>DUY NGUYỄN</strong> • Sổ tay Samsung SCR01 (Offline Edition) — Mở bằng Chrome/Edge bất kỳ lúc nào không cần Internet.
+  </footer>
+
+</div>
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const code = btn.previousElementSibling.innerText;
+    navigator.clipboard.writeText(code).then(() => {
+      btn.textContent = 'Đã copy!';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+    });
+  });
+});
+</script>
+</body>
+</html>
